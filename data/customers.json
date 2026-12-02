@@ -1,0 +1,62 @@
+{
+    "CUST001": {
+        "average_transaction": 2000,
+        "usual_locations": [
+            "Kakinada",
+            "Vizag",
+            "Hyderabad"
+        ],
+        "usual_devices": [
+            "Mobile"
+        ],
+        "usual_login_hours": [
+            9,
+            10,
+            11,
+            15,
+            18,
+            19,
+            20
+        ],
+        "transaction_count": 51,
+        "login_count": 2
+    },
+    "CUST002": {
+        "average_transaction": 25000,
+        "usual_locations": [
+            "Hyderabad"
+        ],
+        "usual_devices": [
+            "Laptop"
+        ],
+        "usual_login_hours": [
+            8,
+            9,
+            10,
+            14,
+            15,
+            16
+        ],
+        "transaction_count": 120
+    },
+    "CUST003": {
+        "average_transaction": 25000.0,
+        "usual_locations": [
+            "Kakinada",
+            "Banglore"
+        ],
+        "usual_devices": [
+            "Mobile"
+        ],
+        "usual_login_hours": [],
+        "transaction_count": 1
+    },
+    "CUST004": {
+        "average_transaction": null,
+        "usual_locations": [],
+        "usual_devices": [],
+        "usual_login_hours": [],
+        "transaction_count": 0
+    }
+}
+
