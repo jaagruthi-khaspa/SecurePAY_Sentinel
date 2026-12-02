@@ -1,0 +1,67 @@
+[
+    {
+        "transaction_id": "TXN001",
+        "customer_id": "CUST001",
+        "amount": 5000
+    },
+    {
+        "transaction_id": "TXN101",
+        "customer_id": "CUST001",
+        "amount": 1500,
+        "location": "Kakinada",
+        "device": "Mobile",
+        "risk_score": 0,
+        "severity": "LOW",
+        "status": "ANALYZED",
+        "reasons": []
+    },
+    {
+        "transaction_id": "TXN102",
+        "customer_id": "CUST001",
+        "amount": 25000,
+        "location": "Mumbai",
+        "device": "Unknown",
+        "risk_score": 90,
+        "severity": "CRITICAL",
+        "status": "ANALYZED",
+        "reasons": [
+            {
+                "activity": "HIGH_TRANSACTION_AMOUNT",
+                "points": 40,
+                "explanation": "Transaction amount is significantly higher than usual."
+            },
+            {
+                "activity": "UNUSUAL_LOCATION",
+                "points": 30,
+                "explanation": "Transaction from an unfamiliar location."
+            },
+            {
+                "activity": "UNKNOWN_DEVICE",
+                "points": 20,
+                "explanation": "Activity detected from an unfamiliar device."
+            }
+        ]
+    },
+    {
+        "transaction_id": "TXN103",
+        "customer_id": "CUST003",
+        "amount": 100000,
+        "location": "Mumbai",
+        "device": "Unknown",
+        "risk_score": 0,
+        "severity": "UNASSESSED",
+        "status": "INSUFFICIENT_HISTORY",
+        "reasons": []
+    },
+    {
+        "transaction_id": "TXN103",
+        "customer_id": "CUST004",
+        "amount": 2000.0,
+        "location": "hyderabad",
+        "device": "mobile",
+        "risk_score": 0,
+        "severity": "UNASSESSED",
+        "status": "INSUFFICIENT_HISTORY",
+        "reasons": []
+    }
+]
