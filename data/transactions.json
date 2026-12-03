@@ -1,0 +1,14 @@
+[
+    {
+        "transaction_id": "CUST001",
+        "customer_id": "CUST001",
+        "amount": 2000.0,
+        "location": "Vizag",
+        "device": "Mobile",
+        "risk_score": 0,
+        "severity": "LOW",
+        "status": "ANALYZED",
+        "reasons": [],
+        "activity_type": "TRANSACTION"
+    }
+]

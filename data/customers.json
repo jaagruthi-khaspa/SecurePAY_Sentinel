@@ -1,6 +1,6 @@
 {
     "CUST001": {
-        "average_transaction": 2000,
+        "average_transaction": 2000.0,
         "usual_locations": [
             "Kakinada",
             "Vizag",
@@ -18,8 +18,8 @@
             19,
             20
         ],
-        "transaction_count": 51,
-        "login_count": 2
+        "transaction_count": 52,
+        "login_count": 5
     },
     "CUST002": {
         "average_transaction": 25000,
@@ -59,4 +59,3 @@
         "transaction_count": 0
     }
 }
-
